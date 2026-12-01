@@ -1,0 +1,9 @@
+{
+    "name": "observatorio-orionis/clube-astronomia",
+    "description": "Sistema completo de gerenciamento de Clube de Astronomia Amadora em PHP 8+, MySQL e Bootstrap 5.3+",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.1"
+    }
+}
